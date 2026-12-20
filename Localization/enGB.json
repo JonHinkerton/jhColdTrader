@@ -4,28 +4,28 @@
             "Text": "Cold Trader"
         },
 		"975b5c36-0bce-4ddd-b694-0de607f42f3d": {
-            "Text": "Cold Traders are the masters of illicit trade throughout the Expanse. Dealing in all manner of goods banned by the Imperium from drugs to people, but most often in exotic xenos technology. A Cold Trader's world of dangerous people and clandestine meetings requires them to be both savvy negotiators and crack shots."
+            "Text": "Cold Traders are the masters of illicit trade throughout the Expanse, dealing in all manner of goods banned by the Imperium from drugs to people, but most often in exotic xenos technology. A Cold Trader's world of dangerous people and clandestine meetings requires them to be both savvy negotiators and crack shots."
         },
 		"359ad1f1-ebe3-44a8-9ee8-613e0cd14d6a": {
-            "Text": "While the Cold Trader is fighting with weapons in both hands, the attack from the second hand (depending on which hand she attacked with first in the {g|Encyclopedia:Round}round{/g}) does not cost any additional {g|Encyclopedia:ActionPoints}AP{/g}."
+            "Text": "While the Cold Trader is fighting with weapons in both hands, the attack from the second hand (depending on which hand they attacked with first in the {g|Encyclopedia:Round}round{/g}) does not cost any additional {g|Encyclopedia:ActionPoints}AP{/g}. The penalty to {g|Encyclopedia:WarhammerBallisticSkill}Ballistic Skill{/g} or {g|Encyclopedia:WarhammerWeaponSkill}Weapon Skill{/g} for the second attack still applies."
         },
 		"41151b8e-5769-4d23-9452-b881221516fc": {
             "Text": "The Cold Trader can use either {g|Encyclopedia:WarhammerFellowship}Fellowship{/g} or {g|Encyclopedia:WarhammerIntelligence}Intelligence{/g} for Intelligence-based {g|Encyclopedia:Skills}skills{/g}, whichever is higher. Additionally, a Cold Trader can reroll failed {g|Encyclopedia:SkillCommerce}Commerce{/g} {g|Encyclopedia:Test}tests{/g} (+1 attempt for each test)."
         },
 		"63ad8465-a996-47dc-8629-c562330b6761": {
-            "Text": "The Rogue Trader's {g|Encyclopedia:Reputation}reputation{/g} level grants the Cold Trade additional {g|Encyclopedia:Bonus}bonuses{/g}:\n-<indent=5%><i>Drusians</i>: +<u>(reputation level)</u> to all {g|Encyclopedia:ResistanceTest}resistance tests{/g} and +<u>(2 × reputation level)</u> to {g|Encyclopedia:SkillLoreImperium}Lore (Imperium){/g}.</indent>\n-<indent=5%><i>Explorators</i>: +<u>(reputation level)</u>% to {g|Encyclopedia:WarhammerArmourGlossary}armour{/g} and +<u>(2 × reputation level)</u> to {g|Encyclopedia:SkillTechUse}Tech-Use{/g}.</indent>\n-<indent=5%><i>Kasballica Mission</i>: +<u>(reputation level)</u>% to {g|Encyclopedia:DodgeGlossary}dodge{/g} and {g|Encyclopedia:Parry}parry{/g} and +<u>(2 × reputation level)</u> to {g|Encyclopedia:SkillCommerce}Commerce{/g}.</indent>\n-<indent=5%><i>Fellowship of the Void</i>: +<u>(reputation level)</u>% to {g|Encyclopedia:CritChancesAndCritDamageGlossary}critical hit{/g} chance and +<u>(2 × reputation level)</u> to {g|Encyclopedia:SkillCoercion}Coercion{/g}.</indent>\n-<indent=5%><i>The Imperial Navy</i>: +<u>(reputation level)</u>% to {g|Encyclopedia:DetailsOfTheCoverGlossary}cover efficiency{/g} and +<u>(2 × reputation level)</u> to {g|Encyclopedia:SkillPersuasion}Persuasion{/g}.</indent>"
+            "Text": "The Rogue Trader's {g|Encyclopedia:Reputation}reputation{/g} level grants the Cold Trader additional {g|Encyclopedia:Bonus}bonuses{/g}:\n-<indent=5%><i>Drusians</i>: +<u>(reputation level)</u> to all {g|Encyclopedia:ResistanceTest}resistance tests{/g} and +<u>(2 × reputation level)</u> to {g|Encyclopedia:SkillLoreImperium}Lore (Imperium){/g}.</indent>\n-<indent=5%><i>Explorators</i>: +<u>(reputation level)</u>% to {g|Encyclopedia:WarhammerArmourGlossary}armour{/g} and +<u>(2 × reputation level)</u> to {g|Encyclopedia:SkillTechUse}Tech-Use{/g}.</indent>\n-<indent=5%><i>Kasballica Mission</i>: +<u>(reputation level)</u>% to {g|Encyclopedia:DodgeGlossary}dodge{/g} and {g|Encyclopedia:Parry}parry{/g} and +<u>(2 × reputation level)</u> to {g|Encyclopedia:SkillCommerce}Commerce{/g}.</indent>\n-<indent=5%><i>Fellowship of the Void</i>: +<u>(reputation level)</u>% to {g|Encyclopedia:CritChancesAndCritDamageGlossary}critical hit{/g} chance and +<u>(2 × reputation level)</u> to {g|Encyclopedia:SkillCoercion}Coercion{/g}.</indent>\n-<indent=5%><i>The Imperial Navy</i>: +<u>(reputation level)</u>% to {g|Encyclopedia:DetailsOfTheCoverGlossary}cover efficiency{/g} and +<u>(2 × reputation level)</u> to {g|Encyclopedia:SkillPersuasion}Persuasion{/g}.</indent>"
         },
 		"5bea6b9b-fdb9-4466-9bc6-9c5010f5f799": {
             "Text": "Apex of Brilliance"
         },
 		"4727c0f9-b575-4c6a-8652-a391c1518276": {
-            "Text": "You decoded an ancient riddle an uncovered a cache of archeotech."
+            "Text": "You decoded an ancient riddle and uncovered a cache of archeotech."
         },
 		"9361088a-865c-4e15-b874-0ca2e7bbab4d": {
             "Text": "Illustrious Glory"
         },
 		"55b2d3ae-d3e6-462e-93a4-f04533325535": {
-            "Text": "You impersonated an Imperial customs official and passed goods through a port for months."
+            "Text": "You impersonated an Imperial customs official and passed goods through a secure port for months."
         },
 		"534bae32-41e2-4696-9b53-ead694200c50": {
             "Text": "Feat of Greatness"
@@ -37,7 +37,7 @@
             "Text": "Grim Portents"
         },
 		"84304bc5-0970-4454-b6e6-178e6ac5e63b": {
-            "Text": "You unwittingly provided arms to a buyer who tuned out to be the front for a chaos cult."
+            "Text": "You unwittingly provided arms to a buyer who turned out to be the front for a chaos cult, resulting in a horrific massacre."
         },
 		"56cd4a01-3f65-4037-9e91-923f5a598021": {
             "Text": "Brand of Shame"
@@ -55,19 +55,19 @@
             "Text": "Cold Confidence"
         },
 		"36d25193-6267-467e-ab9a-a350489493fd": {
-            "Text": "Any time the Cold Trader would use Willpower, they may use Fellowship instead."
+            "Text": "Any time an {g|Encyclopedia:Ability}ability{/g} or {g|Encyclopedia:Talent}talent{/g} uses {g|Encyclopedia:WarhammerWillpower}Willpower{/g}, the Cold Trader can use their {g|Encyclopedia:WarhammerFellowship}Fellowship{/g} value instead, if it is higher."
         },
 		"67e4f849-c56d-44fe-9d5f-a5a01ded75a3": {
             "Text": "Watch Your Back"
         },
 		"380382f6-6fd4-477f-8b3b-df31cd31a717": {
-            "Text": "The Cold Trader's Dodge is based on Perception rather than Agility."
+            "Text": "If the Cold Trader's {g|Encyclopedia:WarhammerPerception}Perception{/g} is higher than their {g|Encyclopedia:WarhammerAgility}Agility{/g}, their {g|Encyclopedia:DodgeGlossary}dodge{/g} is calculated using Perception instead."
         },
 		"b2a04b5e-ef8a-4539-9e4c-1e635f6aedcf": {
             "Text": "Close the Deal"
         },
 		"d699d7bc-54de-4897-99bb-255dc6a45b00": {
-            "Text": "When the Cold Trader's target is under 50% wounds, the Cold Trader gains Fellowship Value to Armor Penetration and ignores Fellowship Bonus Deflection."
+            "Text": "When attacking targets that have less than 50% {g|Encyclopedia:HitPoints}wounds{/g}, the Cold Trader gains {g|Encyclopedia:ArmourPenetration}armour penetration{/g} equal to their {g|Encyclopedia:WarhammerFellowship}Fellowship{/g} value and ignores an amount of {g|Encyclopedia:Deflection}deflection{/g} equal to their Fellowship {g|Encyclopedia:Bonus}bonus{/g}."
         },
 		"44911717-386a-4fff-adf5-3c68827c6cfe": {
 		  "Offset": 0,
