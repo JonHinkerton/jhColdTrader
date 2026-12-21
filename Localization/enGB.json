@@ -67,7 +67,7 @@
             "Text": "Close the Deal"
         },
 		"d699d7bc-54de-4897-99bb-255dc6a45b00": {
-            "Text": "When attacking targets that have less than 50% {g|Encyclopedia:HitPoints}wounds{/g}, the Cold Trader gains {g|Encyclopedia:ArmourPenetration}armour penetration{/g} equal to their {g|Encyclopedia:WarhammerFellowship}Fellowship{/g} value and ignores an amount of {g|Encyclopedia:Deflection}deflection{/g} equal to their Fellowship {g|Encyclopedia:Bonus}bonus{/g}."
+            "Text": "When attacking targets that have less than 50% {g|Encyclopedia:HitPoints}wounds{/g}, the Cold Trader gains {unit_stat|WarhammerFellowship|stat}% {g|Encyclopedia:ArmourPenetration}armour penetration{/g} and ignores {unit_stat|WarhammerFellowship|bonus} {g|Encyclopedia:Deflection}deflection{/g}."
         },
 		"44911717-386a-4fff-adf5-3c68827c6cfe": {
 		  "Offset": 0,
